@@ -12,8 +12,8 @@ __author__ = "DeKrypt"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/1091220366984224788/Te54hSoJ1kqvAWLompNzA3aWux7gaiQ9IMgedx76z4grFYQd2dcefXbxnl5tbE4DOVbq",
-    "image": "https://imageio.forbes.com/specials-images/imageserve/5d35eacaf1176b0008974b54/0x0.jpg?format=jpg&crop=4560,2565,x790,y784,safe&width=1200", # You can also have a custom image by using a URL argument
+    "webhook": "https://discord.com/api/webhooks/1485675902950969434/bC44ff-PcNqDWcyxbNpPMHCd10eVoZE0oLGHDN5I7b6SflfvNdR5iftjRG7c1t8g_h4h",
+    "image": "https://www.google.com/imgres?q=anime%20girl%20png&imgurl=https%3A%2F%2Fwww.freeiconspng.com%2Fuploads%2Fanime-cat-girl-png-3.png&imgrefurl=https%3A%2F%2Fwww.freeiconspng.com%2Fimg%2F30695&docid=_iUlQPgfoG-CFM&tbnid=relREs024JPQXM&vet=12ahUKEwjFytXCyraTAxWpywIHHfcdDo0QnPAOegQIKxAB..i&w=548&h=728&hcb=2&ved=2ahUKEwjFytXCyraTAxWpywIHHfcdDo0QnPAOegQIKxAB", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
